@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klee John Quimado - Web Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">Klee John Quimado
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- Hero Section -->
+<section class="hero" aria-labelledby="intro-title">
+  <div class="container grid hero-grid">
+    <div class="hero-text">
+      <h1 id="intro-title">Hi, I'm <span class="highlight">Klee John Quimado</span></h1>
+      <p class="lead">A Web Developer passionate about crafting responsive and engaging web experiences.</p>
+      <div class="button-group">
+        <a href="#projects" class="btn">
+          <i class="fas fa-laptop-code"></i> See my work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Contact me
+        </a>
+      </div>
+    </div>
+    <figure class="profile">
+      <img src="uploads/profile1.jpg" alt="Portrait of Klee John Quimado" />
+      <figcaption><i class="fas fa-map-marker-alt"></i> Based in Butuan City, PH</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+    <!-- About Section -->
+<section id="about" aria-labelledby="about-title">
+  <div class="container about-text">
+    <h2 id="about-title">About Me</h2>
+    <p>
+      I'm a passionate <strong>Web Developer</strong> who turns ideas into interactive realities!
+       My focus is on writing clean I focus on the fundamentals writing immaculate 
+      <strong>HTML</strong>, leveraging <strong>CSS</strong>, for beautiful, responsive design, 
+       and bringing sites to life with <strong>JavaScript</strong>.
+    </p>
+    <p>
+      I'm always digging into new tools and techniques to ensure my craft is sharp and the user experience is flawless.
+    </p>
+    <div class="about-highlights">
+      <div><i class="fas fa-code"></i> Clean, semantic code</div>
+      <div><i class="fas fa-mobile-alt"></i> Responsive design</div>
+      <div><i class="fas fa-lightbulb"></i> Creative problem-solving</div>
+    </div>
+    <div class="about-links">
+      <a href="https://github.com/eelk01" 
+         target="_blank" rel="noopener" class="btn">
+        <i class="fab fa-github"></i> Visit My GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="uploads/oldhtml.jpg" alt="Portfolio Website" />
+            <div class="card-badge">
+              <h3>Portfolio Website</h3>
+              <p>A responsive personal site showcasing my projects, skills, and background with a clean design.</p>
+              <a href="#" class="btn btn-outline">View Project</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="uploads/Practive.jpg" alt="Practice" />
+            <div class="card-badge">
+              <h3>Practice Site</h3>
+              <p>Website for managing contacts with HTML, CSS, and dynamic forms.</p>
+              <a href="#" class="btn btn-outline">View Project</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="uploads/foodrestaurant.jpg" alt="Restaurant Website" />
+            <div class="card-badge">
+              <h3>Restaurant Website</h3>
+              <p>A responsive restaurant website with menu display and online table booking.</p>
+              <a href="#" class="btn btn-outline">View Project</a>
+            </div>
+          </article>
+        </div>
+        <button id="add-project-btn" class="btn" style="margin-top:20px;">➕ Add Project</button>
+        <!-- Add Project Modal -->
+        <div id="add-project-modal" class="modal" style="display: none;">
+          <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Add New Project</h3>
+            <form id="add-project-form" enctype="multipart/form-data">
+              <input type="text" id="new-project-title" name="title" placeholder="Project Title" required>
+              <textarea id="new-project-desc" name="description" placeholder="Project Description" required></textarea>
+              <input type="file" id="new-project-image" name="image" accept="image/*" required>
+              <button type="submit" class="btn">Add Project</button>
+            </form>
+            <div id="add-project-status"></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" aria-labelledby="section-title">
+    <h2 id="skills-title" class="section-title">Skills</h2>
+      <div class="skills">
+         <span class="skill-tag">💻 HTML5</span>
+         <span class="skill-tag">🎨 CSS3</span>
+         <span class="skill-tag">⚡ JavaScript</span>
+         <span class="skill-tag">📱 Responsive Design</span>
+         <span class="skill-tag">🔧 Git & GitHub</span>
+         <span class="skill-tag">♿ Accessibility</span>
+         <span class="skill-tag">🧩 Problem Solving</span>
+      </div>
+    </section>
+
+ <!-- Contact Section -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container contact">
+    <h2 id="contact-title" class="section-title">Contact</h2>
+    <div class="contact-info">
+      <p class="contact-item">
+        📧 <a href="mailto:kleejohn13@gmail.com">kleejohn13@gmail.com</a>
+      </p>
+      <p class="contact-item">
+        🐙 <a href="https://github.com/eelk01" target="_blank">
+          https://github.com/eelk01
+        </a>
+      </p>
+      <p class="contact-item">
+        📍 Butuan City, Philippines
+      </p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>
+      <span id="year">2025</span> © Klee John Quimado · Built with HTML & CSS
+    </p>
+  </footer>
+
+  <script>
+    // Auto-update year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Theme Toggle + Edit Button + Upload Forms -->
+<div style="position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 10px;">
+  <button id="theme-toggle" class="btn">🌙 Toggle Theme</button>
+  <button id="edit-about" class="btn btn-outline">✏️ Edit About</button>
+  <button id="upload-profile-btn" class="btn btn-outline">📷 Upload Profile</button>
+</div>
+
+<!-- Upload Modals -->
+<div id="profile-upload-modal" class="modal" style="display: none;">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Upload Profile Image</h3>
+    <form id="profile-upload-form" enctype="multipart/form-data">
+      <input type="file" id="profile-image" name="profileImage" accept="image/*" required>
+      <button type="submit" class="btn">Upload Profile Image</button>
+    </form>
+    <div id="profile-upload-status"></div>
+  </div>
+</div>
+
+<div id="project-upload-modal" class="modal" style="display: none;">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Upload Project Image</h3>
+    <form id="project-upload-form" enctype="multipart/form-data">
+      <input type="file" id="project-image" name="projectImage" accept="image/*" required>
+      <button type="submit" class="btn">Upload Project Image</button>
+    </form>
+    <div id="project-upload-status"></div>
+  </div>
+</div>
+
+<script>
+  // ========================
+  // 1. Dark/Light Theme Toggle
+  // ========================
+  const toggleBtn = document.getElementById("theme-toggle");
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    toggleBtn.textContent = 
+      document.body.classList.contains("dark-mode") ? "☀️ Light Mode" : "🌙 Dark Mode";
+  });
+
+  // ========================
+  // 2. Editable "About" Section
+  // ========================
+  const editBtn = document.getElementById("edit-about");
+  const aboutSection = document.querySelector("#about .about-text");
+
+  editBtn.addEventListener("click", () => {
+    const isEditable = aboutSection.contentEditable === "true";
+    aboutSection.contentEditable = !isEditable;
+    editBtn.textContent = isEditable ? "✏️ Edit About" : "💾 Save";
+    aboutSection.style.border = isEditable ? "none" : "2px dashed #660000";
+    aboutSection.focus();
+  });
+
+  // ========================
+  // 3. Upload Functionality
+  // ========================
+  // Modal functionality
+  const profileModal = document.getElementById("profile-upload-modal");
+  const projectModal = document.getElementById("project-upload-modal");
+  const profileBtn = document.getElementById("upload-profile-btn");
+  const closeBtns = document.querySelectorAll(".close");
+
+  // Open modals
+  profileBtn.addEventListener("click", () => {
+    profileModal.style.display = "block";
+  });
+
+  // Close modals
+  closeBtns.forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.target.closest(".modal").style.display = "none";
+    });
+  });
+
+  // Close modals when clicking outside
+  window.addEventListener("click", (e) => {
+    if (e.target.classList.contains("modal")) {
+      e.target.style.display = "none";
+    }
+  });
+
+  // Profile image upload
+  document.getElementById("profile-upload-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const formData = new FormData();
+    const fileInput = document.getElementById("profile-image");
+    const statusDiv = document.getElementById("profile-upload-status");
+    if (!fileInput.files[0]) {
+      statusDiv.innerHTML = "<p style='color: red;'>Please select a file</p>";
+      return;
+    }
+    formData.append("profileImage", fileInput.files[0]);
+    statusDiv.innerHTML = "<p>Uploading...</p>";
+    try {
+      const response = await fetch("/upload-profile", {
+        method: "POST",
+        body: formData
+      });
+      const result = await response.json();
+      if (result.success) {
+        statusDiv.innerHTML = "<p style='color: green;'>Upload successful!</p>";
+        // Update profile image on page
+        const profileImg = document.querySelector(".profile img");
+        if (profileImg) {
+          profileImg.src = result.imagePath + '?t=' + new Date().getTime();
+        }
+        setTimeout(() => {
+          profileModal.style.display = "none";
+          statusDiv.innerHTML = "";
+          fileInput.value = "";
+        }, 2000);
+      } else {
+        statusDiv.innerHTML = `<p style='color: red;'>Error: ${result.error}</p>`;
+      }
+    } catch (error) {
+      statusDiv.innerHTML = `<p style='color: red;'>Upload failed: ${error.message}</p>`;
+    }
+  });
+
+  // Project image upload
+  document.getElementById("project-upload-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const formData = new FormData();
+    const fileInput = document.getElementById("project-image");
+    const statusDiv = document.getElementById("project-upload-status");
+    if (!fileInput.files[0]) {
+      statusDiv.innerHTML = "<p style='color: red;'>Please select a file</p>";
+      return;
+    }
+    formData.append("projectImage", fileInput.files[0]);
+    statusDiv.innerHTML = "<p>Uploading...</p>";
+    try {
+      const response = await fetch("/upload-project", {
+        method: "POST",
+        body: formData
+      });
+      const result = await response.json();
+      if (result.success) {
+        statusDiv.innerHTML = "<p style='color: green;'>Upload successful! Refresh to see changes.</p>";
+        setTimeout(() => {
+          projectModal.style.display = "none";
+          statusDiv.innerHTML = "";
+          fileInput.value = "";
+        }, 2000);
+      } else {
+        statusDiv.innerHTML = `<p style='color: red;'>Error: ${result.error}</p>`;
+      }
+    } catch (error) {
+      statusDiv.innerHTML = `<p style='color: red;'>Upload failed: ${error.message}</p>`;
+    }
+  });
+
+  // ========================
+  // 4. Add Project Functionality
+  // ========================
+  const addProjectBtn = document.getElementById("add-project-btn");
+  const addProjectModal = document.getElementById("add-project-modal");
+  const addProjectForm = document.getElementById("add-project-form");
+  const addProjectStatus = document.getElementById("add-project-status");
+
+  // Open Add Project Modal
+  addProjectBtn.addEventListener("click", () => {
+    addProjectModal.style.display = "block";
+  });
+
+  // Close Add Project Modal
+  addProjectModal.querySelector(".close").addEventListener("click", () => {
+    addProjectModal.style.display = "none";
+  });
+
+  // Add Project Form Submission
+  addProjectForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    addProjectStatus.innerHTML = "Adding...";
+    const formData = new FormData(addProjectForm);
+    try {
+      const response = await fetch("/add-project", {
+        method: "POST",
+        body: formData
+      });
+      const result = await response.json();
+      if (result.success) {
+        addProjectStatus.innerHTML = "<p style='color: green;'>Project added!</p>";
+        // Update DOM with new project
+        const cards = document.querySelector("#projects .cards");
+        const article = document.createElement("article");
+        article.className = "card";
+        article.innerHTML = `
+          <img src="${result.imagePath}" alt="${formData.get("title")}" onerror="this.onerror=null;this.src='uploads/default-project-1.png';" />
+          <div class="card-badge">
+            <h3>${formData.get("title")}</h3>
+            <p>${formData.get("description")}</p>
+            <a href="#" class="btn btn-outline">View Project</a>
+          </div>
+        `;
+        cards.appendChild(article);
+        setTimeout(() => {
+          addProjectModal.style.display = "none";
+          addProjectStatus.innerHTML = "";
+          addProjectForm.reset();
+        }, 2000);
+      } else {
+        addProjectStatus.innerHTML = `<p style='color: red;'>Error: ${result.error}</p>`;
+      }
+    } catch (error) {
+      addProjectStatus.innerHTML = `<p style='color: red;'>Failed: ${error.message}</p>`;
+    }
+  });
+</script>
+
+</body>
+</html>
